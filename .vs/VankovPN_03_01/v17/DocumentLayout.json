@@ -1,0 +1,47 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\st310-02\\Desktop\\\u0412\u0430\u043D\u044C\u043A\u043E\u0432\\VankovPN_03_01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3EDAAA98-D615-4061-997C-7239A16B4E75}|VankovPN_03_01.vcxproj|C:\\Users\\st310-02\\Desktop\\\u0412\u0430\u043D\u044C\u043A\u043E\u0432\\VankovPN_03_01\\VankovPN_03_01.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3EDAAA98-D615-4061-997C-7239A16B4E75}|VankovPN_03_01.vcxproj|solutionrelative:VankovPN_03_01.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VankovPN_03_01.cpp",
+              "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\\u0412\u0430\u043D\u044C\u043A\u043E\u0432\\VankovPN_03_01\\VankovPN_03_01.cpp",
+              "RelativeDocumentMoniker": "VankovPN_03_01.cpp",
+              "ToolTip": "C:\\Users\\st310-02\\Desktop\\\u0412\u0430\u043D\u044C\u043A\u043E\u0432\\VankovPN_03_01\\VankovPN_03_01.cpp",
+              "RelativeToolTip": "VankovPN_03_01.cpp",
+              "ViewState": "AQIAACQAAAAAAAAAAAAAAC8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-24T04:23:13.747Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1076,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
